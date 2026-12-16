@@ -1,0 +1,31 @@
+{
+  "name": "NitroCord — Hội Bạn Thân",
+  "short_name": "NitroCord",
+  "description": "Discord Clone Full Nitro riêng tư cho nhóm bạn 3-5 người — Voice 384kbps, Stream 4K 60fps & Chat Realtime",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1e1f22",
+  "theme_color": "#1e1f22",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
